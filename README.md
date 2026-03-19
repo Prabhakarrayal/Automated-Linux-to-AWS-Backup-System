@@ -28,6 +28,8 @@ As a **Computer Science Graduate**, I designed this system to follow industry-st
 4.  **Cloud Migration:** Uses the AWS CLI to sync the local archive to a specific S3 bucket.
 5.  **Housekeeping:** Deletes the local temporary archive and cleans up cloud files older than 7 days.
 
+---
+
 ## 💻 Example Usage (Real-World Scenario)
 
 ### **Scenario: Backing up a Web Server Configuration**
@@ -53,6 +55,8 @@ Run the following command to link your local machine to your AWS account:
 aws configure
 # Enter your AWS Access Key, Secret Key, and Region.
 ```
+---
+
 ## 3. Deployment Commands
 ```
 # Move the script to the global binary folder
@@ -63,12 +67,16 @@ sudo chmod +x /usr/local/bin/backup.sh
 sudo touch /var/log/backup.log
 sudo chmod 666 /var/log/backup.log
 ```
+---
+
 ## ⏰ Automation (The "Set-and-Forget" Part)
 To run this backup every night at 00:00 (Midnight), add this line to your Crontab (`crontab -e`):
 
 ```
 0 0 * * * /usr/local/bin/backup.sh >> /var/log/backup.log 2>&1
 ```
+---
+
 ## 📈 System Logs (Expected Output)
 Check your logs at `/var/log/backup.log` to see the system in action:
 
@@ -78,6 +86,8 @@ Check your logs at `/var/log/backup.log` to see the system in action:
 [2026-03-18] UPLOAD: File successfully migrated to s3://my-backup-bucket/.
 [2026-03-18] CLEANUP: Temporary files removed. System Healthy.
 ```
+---
+
 ## ✍️ Author
 Prabhakar Rayal B.Tech CSE | Graphic Era Hill University 📍 Rishikesh, Uttarakhand, India
 
@@ -87,5 +97,7 @@ Prabhakar Rayal B.Tech CSE | Graphic Era Hill University 📍 Rishikesh, Uttarak
 
 [Naukari Profile](https://www.naukri.com/mnjuser/profile?id=&altresid)
 
-⭐ Support
+---
+
+## ⭐ Support
 If this project helped you understand cloud automation or Bash scripting, please Star ⭐ this repository! It helps me know the project is useful to the community.
